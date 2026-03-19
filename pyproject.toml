@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gello-teleop"
+version = "0.1.0"
+description = "GELLO teleoperation agent with Franka forward kinematics"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "scipy",
+    "dm-control",
+]
+
+[project.optional-dependencies]
+gello = ["gello"]
+
+[tool.setuptools.packages.find]
+include = ["gello_teleop*"]
+
+[tool.setuptools.package-data]
+"gello_teleop.franka_fr3" = ["*.xml", "*.md", "LICENSE"]
+"gello_teleop.franka_fr3.assets" = ["*.obj", "*.stl"]
