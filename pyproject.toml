@@ -13,6 +13,11 @@ dependencies = [
     "dm-control",
 ]
 
+[project.urls]
+Homepage = "https://github.com/RLinf/gello-teleop"
+Repository = "https://github.com/RLinf/gello-teleop"
+Issues = "https://github.com/RLinf/gello-teleop/issues"
+
 [project.optional-dependencies]
 gello = ["gello"]
 
